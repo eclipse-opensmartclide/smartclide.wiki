@@ -10,7 +10,7 @@ service-creation|2022-01-06       |2022-03-04T11:43:00Z|
 service-discovery|2022-02-02      |2022-03-15T09:58:33Z|
 smart-assistant|2022-03-14        |2022-03-15T08:06:01Z|
 smart-assistant|2022-03-14        |2022-03-15T08:06:30Z|
-smartclide-ide|1.0                |2022-03-04T11:43:10Z|
+[smartclide-ide](https://github.com/eclipse-researchlabs/smartclide-ide-front-end)|1.0                |2022-03-04T11:43:10Z|https://github.com/eclipse-researchlabs/smartclide-ide-front-end/releases
 [smartclide-monitoring](https://github.com/eclipse-researchlabs/smartclide-context)|2022-03-15  |2022-03-15T11:15:17Z|https://github.com/eclipse-researchlabs/smartclide-context/releases
 sonarqube-uom|latest              |2022-03-04T11:38:47Z|
 [tdinterest](https://github.com/eclipse-researchlabs/smartclide-TD-Interest)|2022-02-28             |2022-03-04T12:14:33Z|https://github.com/eclipse-researchlabs/smartclide-TD-Interest/releases
