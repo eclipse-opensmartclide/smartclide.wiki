@@ -1,6 +1,6 @@
 Component | Version | Time of last deployment | Releasenotes
 -|-|-|-
-api_gateway|2022-01-26            |2022-03-15T10:02:22Z|
+[api-gateway](https://github.com/eclipse-researchlabs/smartclide-api-gateway)|2022-01-26            |2022-03-15T10:02:22Z|https://github.com/eclipse-researchlabs/smartclide-api-gateway/releases
 demo-dle|latest                   |2022-03-04T12:14:33Z|
 demo-ng|latest                    |2022-03-04T12:17:10Z|
 demo-rmv|latest                   |2022-03-04T12:14:33Z|
@@ -15,4 +15,4 @@ smartclide-ide|1.0                |2022-03-04T11:43:10Z|
 sonarqube-uom|latest              |2022-03-04T11:38:47Z|
 tdinterest|2022-02-28             |2022-03-04T12:14:33Z|
 tdprincipal|2022-03-02            |2022-03-04T11:35:22Z|
-tdreusability|2022-02-11          |2022-03-04T11:35:19Z|
+[tdreusability](https://github.com/eclipse-researchlabs/smartclide-td-reusability-theia)|2022-02-11          |2022-03-04T11:35:19Z|https://github.com/eclipse-researchlabs/smartclide-td-reusability-theia/releases
