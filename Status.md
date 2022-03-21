@@ -4,7 +4,7 @@ Component | Version | Time of last deployment | Releasenotes
 demo-dle|latest                   |2022-03-04T12:14:33Z|
 demo-ng|latest                    |2022-03-04T12:17:10Z|
 [RMV](https://github.com/eclipse-researchlabs/smartclide-RMV)|latest                   |2022-03-04T12:14:33Z|https://github.com/eclipse-researchlabs/smartclide-RMV/releases
-jbpm|2022-02-04                   |2022-03-04T12:24:31Z|
+[jbpm](https://github.com/eclipse-researchlabs/smartclide-jbpm)|2022-02-04                   |2022-03-04T12:24:31Z|https://github.com/eclipse-researchlabs/smartclide-jbpm/releases
 mom_api|2022-01-26                |2022-03-04T11:12:32Z|
 [service-creation](https://github.com/eclipse-researchlabs/smartclide-service-creation)|2022-01-06       |2022-03-04T11:43:00Z|https://github.com/eclipse-researchlabs/smartclide-service-creation/releases
 [service-discovery](https://github.com/eclipse-researchlabs/smartclide-service-discovery-poc)|2022-02-02      |2022-03-15T09:58:33Z|https://github.com/eclipse-researchlabs/smartclide-service-discovery-poc/releases
