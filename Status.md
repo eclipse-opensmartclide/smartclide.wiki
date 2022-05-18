@@ -10,5 +10,5 @@ Component | Version | Time of last deployment | Releasenotes
 [smartclide-ide](https://github.com/eclipse-researchlabs/smartclide-ide-front-end)            | 1.0        | 2022-04-21T09:12:21Z | [Releases](https://github.com/eclipse-researchlabs/smartclide-ide-front-end/releases)
 [smartclide-monitoring](https://github.com/eclipse-researchlabs/smartclide-context)           | 2022-03-15 | 2022-04-26T09:39:51Z | [Releases](https://github.com/eclipse-researchlabs/smartclide-context/releases)
 [tdinterest](https://github.com/eclipse-researchlabs/smartclide-TD-Interest)                  | 2022-04-14 | 2022-04-22T10:07:26Z | [Releases](https://github.com/eclipse-researchlabs/smartclide-TD-Interest/releases)
-[tdprincipal](https://github.com/eclipse-researchlabs/smartclide-TD-Principal)                | 2022-03-18 | 2022-04-26T12:57:13Z | [Releases](https://github.com/eclipse-researchlabs/smartclide-TD-Principal/releases)
+[tdprincipal](https://github.com/eclipse-researchlabs/smartclide-TD-Principal)                | 2022-05-18 | 2022-05-18T12:57:13Z | [Releases](https://github.com/eclipse-researchlabs/smartclide-TD-Principal/releases)
 [tdreusability](https://github.com/eclipse-researchlabs/smartclide-TD-Reusability-Index)      | 2022-02-16 | 2022-04-26T13:03:34Z | [Releases](https://github.com/eclipse-researchlabs/smartclide-TD-Reusability-Index/releases)
