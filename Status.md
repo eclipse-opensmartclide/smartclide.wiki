@@ -2,7 +2,7 @@
 
 Component | Version | Time of last deployment | Release notes
 -|-|-|-
-[smartclide-api-gateway](https://github.com/eclipse-researchlabs/smartclide-api-gateway)      | 2022-01-26 | 2022-04-21T08:54:31Z |
+[smartclide-api-gateway](https://github.com/eclipse-researchlabs/smartclide-api-gateway)      | 2022-01-26 | 2022-04-21T08:54:31Z | [Releases](https://github.com/eclipse-researchlabs/smartclide-api-gateway/releases)
 [smartclide-db-api](https://github.com/eclipse-researchlabs/smartclide-db-api)                | 2022-06-07 | 2022-05-20T14:00:00Z | 
 [smartclide-broker](https://github.com/eclipse-researchlabs/smartclide-broker)                | 2022-01-26 | 2022-04-21T09:12:22Z | 
 [dle](https://github.com/eclipse-researchlabs/smartclide-smart-assistant)                     | 2022-03-21 | 2022-04-21T09:39:47Z | 
