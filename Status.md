@@ -1,3 +1,5 @@
+The current status of all SmartCLIDE components.
+
 Component | Version | Time of last deployment | Release notes
 -|-|-|-
 [smartclide-api-gateway](https://github.com/eclipse-researchlabs/smartclide-api-gateway)      | 2022-01-26 | 2022-04-21T08:54:31Z |
