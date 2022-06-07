@@ -1,4 +1,4 @@
-The current status of all SmartCLIDE components.
+# The current status of all SmartCLIDE components
 
 Component | Version | Time of last deployment | Release notes
 -|-|-|-
