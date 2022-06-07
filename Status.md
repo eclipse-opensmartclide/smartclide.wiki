@@ -1,9 +1,10 @@
-Component | Version | Time of last deployment | Releasenotes
+Component | Version | Time of last deployment | Release notes
 -|-|-|-
-[api-gateway](https://github.com/eclipse-researchlabs/smartclide-api-gateway)                 | 2022-01-26 | 2022-04-21T08:54:31Z | 
+[smartclide-api-gateway](https://github.com/eclipse-researchlabs/smartclide-api-gateway)      | 2022-01-26 | 2022-04-21T08:54:31Z |
+[smartclide-db-api](https://github.com/eclipse-researchlabs/smartclide-db-api)                | 2022-06-07 | 2022-05-20T14:00:00Z | 
+[smartclide-broker](https://github.com/eclipse-researchlabs/smartclide-broker)                | 2022-01-26 | 2022-04-21T09:12:22Z | 
 [dle](https://github.com/eclipse-researchlabs/smartclide-smart-assistant)                     | 2022-03-21 | 2022-04-21T09:39:47Z | 
 [jbpm](https://github.com/eclipse-researchlabs/kie-wb-common)                                 | 2022-02-04 | 2022-04-26T14:06:25Z | 
-[mom_api](https://github.com/eclipse-researchlabs/smartclide-broker)                          | 2022-01-26 | 2022-04-21T09:12:22Z | 
 [service-creation](https://github.com/eclipse-researchlabs/smartclide-service-creation)       | 2022-01-06 | 2022-04-21T08:54:34Z | [Releases](https://github.com/eclipse-researchlabs/smartclide-service-creation/releases)
 [service-discovery](https://github.com/eclipse-researchlabs/smartclide-service-discovery-poc) | 2022-04-11 | 2022-04-21T09:15:26Z | 
 [smart-assistant](https://github.com/eclipse-researchlabs/smartclide-smart-assistant)         | 2022-03-21 | 2022-04-21T09:39:47Z | 
