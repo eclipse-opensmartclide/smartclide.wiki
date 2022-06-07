@@ -1,1 +1,1 @@
-Welcome to the smartclide wiki!
+# Welcome to the SmartCLIDE wiki!
