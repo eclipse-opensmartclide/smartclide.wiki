@@ -1,4 +1,4 @@
-# Welcome to the SmartCLIDE wiki!
+# Welcome to the SmartCLIDE Wiki!
 
 This wiki serves mainly as a reporting mechanism for the development updates taking place for the SmartCLIDE components.
 
